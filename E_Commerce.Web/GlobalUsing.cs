@@ -1,0 +1,10 @@
+﻿global using E_Commerce.Application;
+global using E_Commerce.Domain;
+global using E_Commerce.Infrastructure;
+global using Microsoft.AspNetCore.Identity;
+global using Microsoft.EntityFrameworkCore;
+global using System.Reflection;
+global using E_Commerce.Middlewares;
+global using Microsoft.AspNetCore.Mvc;
+global using Microsoft.AspNetCore.Authorization;
+global using System.Security.Claims;

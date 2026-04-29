@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="E_Commerce.Application/E_Commerce.Application.csproj" />
+  <Project Path="E_Commerce.Domain/E_Commerce.Domain.csproj" />
+  <Project Path="E_Commerce.Infrastructure/E_Commerce.Infrastructure.csproj" />
+  <Project Path="E_Commerce.Web/E_Commerce.Web.csproj" />
+  <Project Path="E_Commerce.Web.ApiTests/E_Commerce.Web.ApiTests.csproj">
+    <Build Solution="Debug|*" Project="false" />
+  </Project>
+</Solution>
